@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { HashRouter, Routes, Route, Link } from "react-router-dom";
 
 import Home from "./pages/Home";
 import Packages from "./pages/Packages";
@@ -8,7 +8,7 @@ import Contact from "./pages/Contact";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <nav>
         <Link to="/">Home</Link> |{" "}
         <Link to="/packages">Packages</Link> |{" "}
@@ -75,7 +75,7 @@ function App() {
   </div>
 
 </footer>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
